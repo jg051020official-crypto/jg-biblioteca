@@ -1,0 +1,33 @@
+BIBLIOTECA JG
+
+GIRIAS
+Opa = oi, fala mano
+Pqp = nossa, caramba
+Brabo = muito bom, top
+Mano = amigo
+Slk = nossa serio
+Daora = legal
+Bora = vamos
+Fechou = combinado
+
+HTML
+Para fazer botao: <button>Clique aqui</button>
+Para fazer titulo: <h1>Meu titulo</h1>
+Para fazer paragrafo: <p>Meu texto</p>
+
+PYTHON
+print("Opa mano")
+nome = "JG"
+
+ANIMAIS PARA FOTO
+gato tem 2 olhos amarelos, orelha pontuda com rosa dentro, pelo laranja com textura, bigode preto fino, nariz rosa
+pato tem bico laranja em formato de triangulo, pena amarela, 2 olhos pretos, pata laranja
+vaca tem mancha preta e branca, chifre branco, 2 olhos pretos, nariz rosa
+dragao tem 2 olhos amarelos com brilho branco, asa grande verde escura, chifre amarelo, escama verde, rabo longo com ponta de flecha, fogo em formato de triangulo laranja com 3 camadas vermelho laranja amarelo, sombra embaixo, luz em cima
+sol tem circulo amarelo com nucleo laranja, raios laranja, ceu azul
+botao tem retangulo arredondado gradiente roxo azul, texto CLIQUE AQUI branco
+
+PERGUNTAS
+O que e JG? JG e uma IA leve que le biblioteca e monta resposta e foto pixel por pixel.
+O que e parametro? Parametro e um numero que diz o quanto uma coisa importa.
+O que e WASM? WASM e um motor rapido que ja fala a lingua do celular.
